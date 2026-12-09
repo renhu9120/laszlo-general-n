@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper; this entry identifies its verification materials."
+type: software
+title: "László's norm inequality for three real matrices in every order: certificate and Lean verification"
+authors:
+  - family-names: Hu
+    given-names: R.
+  - family-names: Lian
+    given-names: P.
+  - family-names: Tian
+    given-names: Y.
+version: 1.0.0
+date-released: 2026-12-09
+repository-code: "https://github.com/renhu9120/laszlo-general-n"
+license: MIT

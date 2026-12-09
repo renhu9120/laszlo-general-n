@@ -1,0 +1,11 @@
+dir: tampered copy of certificate/
+exit code: 1
+wall seconds: 1147.1
+peak working set GB: 0.96
+stdout tail:
+read block (6, 4-2): d 9, m 199, denominator of M 267 bits
+read block (6, 5-1): d 5, m 105, denominator of M 269 bits
+read block (6, 6): d 1, m 17, denominator of M 78 bits
+certificate read: 4 levels, 19 blocks  (117 s)
+REJECTED  (1145 s)
+stderr tail:

@@ -1,0 +1,45 @@
+read block (0, ): d 1, m 50, denominator of M 953 bits
+read block (2, 1-1): d 1, m 264, denominator of M 950 bits
+read block (2, 2): d 1, m 263, denominator of M 952 bits
+read block (4, 1-1-1-1): d 1, m 153, denominator of M 5040 bits
+read block (4, 2-1-1): d 3, m 473, denominator of M 5048 bits
+read block (4, 2-2): d 2, m 323, denominator of M 77 bits
+read block (4, 3-1): d 3, m 485, denominator of M 72 bits
+read block (4, 4): d 1, m 157, denominator of M 69 bits
+read block (6, 1-1-1-1-1-1): d 1, m 27, denominator of M 5026 bits
+read block (6, 2-1-1-1-1): d 5, m 115, denominator of M 5042 bits
+read block (6, 2-2-1-1): d 9, m 205, denominator of M 5040 bits
+read block (6, 2-2-2): d 5, m 117, denominator of M 5035 bits
+read block (6, 3-1-1-1): d 10, m 212, denominator of M 5044 bits
+read block (6, 3-2-1): d 16, m 360, denominator of M 5043 bits
+read block (6, 3-3): d 5, m 116, denominator of M 252 bits
+read block (6, 4-1-1): d 10, m 216, denominator of M 5043 bits
+read block (6, 4-2): d 9, m 199, denominator of M 267 bits
+read block (6, 5-1): d 5, m 105, denominator of M 269 bits
+read block (6, 6): d 1, m 17, denominator of M 78 bits
+certificate read: 4 levels, 19 blocks  (111 s)
+keys: 31390  (335 s)
+index tables: sizes [20736, 850208, 3687936, 2767680], all found: true  (600 s)
+levels ok true, target keys found true
+block (0, ): ok, 156 ms  (600 s)
+block (2, 1-1): ok, 5824 ms  (606 s)
+block (2, 2): ok, 8541 ms  (615 s)
+block (4, 1-1-1-1): ok, 6043 ms  (621 s)
+block (4, 2-1-1): ok, 39547 ms  (660 s)
+block (4, 2-2): ok, 13620 ms  (674 s)
+block (4, 3-1): ok, 45343 ms  (719 s)
+block (4, 4): ok, 4840 ms  (724 s)
+block (6, 1-1-1-1-1-1): ok, 5238 ms  (729 s)
+block (6, 2-1-1-1-1): ok, 19735 ms  (749 s)
+block (6, 2-2-1-1): ok, 50601 ms  (800 s)
+block (6, 2-2-2): ok, 13320 ms  (813 s)
+block (6, 3-1-1-1): ok, 63951 ms  (877 s)
+block (6, 3-2-1): ok, 164963 ms  (1042 s)
+block (6, 3-3): ok, 9775 ms  (1052 s)
+block (6, 4-1-1): ok, 70002 ms  (1122 s)
+block (6, 4-2): ok, 31501 ms  (1153 s)
+block (6, 5-1): ok, 10714 ms  (1164 s)
+block (6, 6): ok, 2408 ms  (1166 s)
+target nonzero keys: 12; mismatching keys: 0
+all stages passed  (1167 s)
+exit 0

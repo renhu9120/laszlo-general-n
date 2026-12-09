@@ -1,0 +1,8 @@
+# Lean build output and downloaded dependencies
+lean/.lake/
+
+# decompressed certificate files (the repository stores the .xz files)
+certificate/*.txt
+
+__pycache__/
+*.pyc
